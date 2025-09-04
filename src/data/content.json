@@ -1,0 +1,88 @@
+{
+  "categories": [
+    {
+      "title": "categories for women",
+      "data": [
+        {
+          "title": "Hoodies & SweatShirts",
+          "description": "Explore Now!",
+          "image": "/assets/hoodies.png"
+        }
+      ]
+    },
+    {
+      "title": "categories for men",
+      "data": [
+        {
+          "title": "Hoodies & SweatShirts",
+          "description": "Explore Now!",
+          "image": "/assets/hoodies.png"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "items": [
+      {
+        "title": "Need Help",
+        "list": [
+          {
+            "label": "Contact Us",
+            "path": "/contact-us"
+          },
+          {
+            "label": "Track Order",
+            "path": "/track-order"
+          },
+          {
+            "label": "Returns and Refunds",
+            "path": "/refunds"
+          },
+          {
+            "label": "FAQ",
+            "path": "/faq"
+          },
+          {
+            "label": "Career",
+            "path": "/career"
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "list": [
+          {
+            "label": "About Us",
+            "path": "/about"
+          },
+          {
+            "label": "Media",
+            "path": "/media"
+          }
+          
+        ]
+      },
+      {
+        "title": "More Info",
+        "list": [
+          {
+            "label": "Terms and Conditions",
+            "path": "/terms"
+          },
+          {
+            "label": "Privacy Policy",
+            "path": "/privacyPolicy"
+          },
+          {
+            "label": "Shipping Policy",
+            "path": "/shippingPolicy"
+          }
+        ]
+      },
+      {
+         "title":"Location"
+      }
+    ],
+    "Copyright": "Copyright @ 2025 ShopEase"
+  }
+}
