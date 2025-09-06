@@ -1,5 +1,6 @@
 import React from "react";
 import { FaFacebookF, FaInstagram, FaTwitter, FaLinkedinIn } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 const Footer = ({ content }) => {
   return (
@@ -13,12 +14,12 @@ const Footer = ({ content }) => {
                 <ul className="space-y-2">
                   {item.list.map((listItem, idx) => (
                     <li key={idx}>
-                      <a
-                        href={listItem.path}
+                      <Link
+                        to={listItem.path}
                         className="text-gray-300 hover:text-white transition-colors"
                       >
                         {listItem.label}
-                      </a>
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -31,38 +32,38 @@ const Footer = ({ content }) => {
 
       {/* Social Media Section */}
       <div className="flex justify-center gap-6 py-4">
-        <a
-          href="https://facebook.com"
+        <Link
+          to="https://facebook.com"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-400 hover:text-white transition-colors"
         >
           <FaFacebookF size={20} />
-        </a>
-        <a
+        </Link>
+        <Link
           href="https://instagram.com"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-400 hover:text-white transition-colors"
         >
           <FaInstagram size={20} />
-        </a>
-        <a
+        </Link>
+        <Link
           href="https://twitter.com"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-400 hover:text-white transition-colors"
         >
           <FaTwitter size={20} />
-        </a>
-        <a
+        </Link>
+        <Link
           href="https://linkedin.com"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-400 hover:text-white transition-colors"
         >
           <FaLinkedinIn size={20} />
-        </a>
+        </Link>
       </div>
 
       {/* Copyright */}

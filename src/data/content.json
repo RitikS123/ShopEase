@@ -1,26 +1,59 @@
 {
-  "categories": [
-    {
-      "title": "categories for women",
-      "data": [
-        {
-          "title": "Hoodies & SweatShirts",
-          "description": "Explore Now!",
-          "image": "/assets/hoodies.png"
-        }
-      ]
-    },
-    {
-      "title": "categories for men",
-      "data": [
-        {
-          "title": "Hoodies & SweatShirts",
-          "description": "Explore Now!",
-          "image": "/assets/hoodies.png"
-        }
-      ]
-    }
-  ],
+   "categories" : [
+  {
+    "id": 1,
+    "name": "Men",
+    "code": "MEN",
+    "description":"Men's Clothing",
+    "types": [
+      { "id": 1, "name": "Jeans", "description": "Comfortable and stylish denim jeans for men." },
+      { "id": 2, "name": "T-Shirts", "description": "Casual cotton T-shirts for everyday wear." },
+      { "id": 3, "name": "Shirts", "description": "Formal and casual shirts in various fabrics." },
+      { "id": 4, "name": "Jackets", "description": "Warm and trendy jackets for all seasons." },
+      { "id": 5, "name": "Shoes", "description": "Sports, formal, and casual footwear." }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Women",
+    "code": "WOMEN",
+    "description":"Women's Clothing",
+    "types": [
+      { "id": 1, "name": "Dresses", "description": "Elegant and casual dresses for all occasions." },
+      { "id": 2, "name": "Tops", "description": "Trendy tops in different styles and colors." },
+      { "id": 3, "name": "Jeans", "description": "Slim fit, bootcut, and other denim styles for women." },
+      { "id": 4, "name": "Kurtas", "description": "Traditional and modern kurtas for women." },
+      { "id": 5, "name": "Heels", "description": "Stylish heels and footwear for women." }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Kids",
+    "code": "KIDS",
+    "description":"Kid's Clothing",
+    "types": [
+      { "id": 1, "name": "T-Shirts", "description": "Fun printed T-shirts for kids." },
+      { "id": 2, "name": "Shorts", "description": "Comfortable shorts for active kids." },
+      { "id": 3, "name": "Dresses", "description": "Cute dresses for girls." },
+      { "id": 4, "name": "School Shoes", "description": "Durable shoes for school and play." },
+      { "id": 5, "name": "Winter Wear", "description": "Warm jackets and sweaters for kids." }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Accessories",
+    "code": "ACCESSORIES",
+    "description":"Accessories",
+    "types": [
+      { "id": 1, "name": "Bags", "description": "Backpacks, handbags, and travel bags." },
+      { "id": 2, "name": "Watches", "description": "Stylish watches for all occasions." },
+      { "id": 3, "name": "Belts", "description": "Leather and fabric belts." },
+      { "id": 4, "name": "Caps", "description": "Trendy caps and hats." },
+      { "id": 5, "name": "Sunglasses", "description": "UV-protected stylish sunglasses." }
+    ]
+  }
+]
+,
   "footer": {
     "items": [
       {

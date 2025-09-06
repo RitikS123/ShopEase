@@ -1,6 +1,8 @@
 import React from "react";
 // import { Search, Heart, ShoppingCart, User } from "lucide-react"; // Lucide icons (optional)
 import { FaHeart, FaShoppingCart, FaUser, FaSearch } from "react-icons/fa";
+import { NavLink } from "react-router-dom";
+import './Navigation.css'
 const Navigation = () => {
   return (
     <nav className="flex items-center py-6 px-8 justify-between bg-white shadow-md">
@@ -15,24 +17,24 @@ const Navigation = () => {
       <div className="flex flex-wrap items-center gap-10 flex-1 justify-center">
         <ul className="flex gap-14 text-gray-600 text-lg font-medium">
           <li>
-            <a className="hover:text-black transition" href="/">
+            <NavLink  className={({isActive})=> isActive ? 'active-link':''} to="/">
               Shop
-            </a>
+            </NavLink>
           </li>
           <li>
-            <a className="hover:text-black transition" href="/mens">
+            <NavLink className={({isActive})=> isActive ? 'active-link':''} to="/men">
               Men
-            </a>
+            </NavLink>
           </li>
           <li>
-            <a className="hover:text-black transition" href="/womens">
+            <NavLink className={({isActive})=> isActive ? 'active-link':''} to="/women">
               Women
-            </a>
+            </NavLink>
           </li>
           <li>
-            <a className="hover:text-black transition" href="/kids">
+            <NavLink className={({isActive})=> isActive ? 'active-link':''} to="/kid">
               Kids
-            </a>
+            </NavLink>
           </li>
         </ul>
       </div>
